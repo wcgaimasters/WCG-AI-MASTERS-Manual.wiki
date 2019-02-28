@@ -1,4 +1,6 @@
 # AI SOCCER GAME
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/kickoff.png" width="600"></img></p>
+
 ***
 **AI Soccer** is a 5:5 robot soccer game where each participant develops an algorithm that controls five robots in a team to defeat the opponent participant algorithm. Using the skeleton programs provided, you can develop a player program in C++ or Python programming languages. The player program can use the robot and ball coordinates or the game image to determine what to do, and set the robots’ speeds to control the robot. We will assume the participant has basic knowledge of C++ or Python and will provide information specifically related to AI Soccer player program development only.
 
