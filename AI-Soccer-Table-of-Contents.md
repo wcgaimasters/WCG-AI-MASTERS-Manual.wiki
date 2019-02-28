@@ -19,4 +19,4 @@
 - Player Program Development Guide for C++
 - Player Program Development Guide for Python
 
-[To Next Page: Section 1 - SPECIFICATIONS](AI-Soccer-Section-1-SPECIFICATIONS-P1)
+[To Next Page: Section 1 - SPECIFICATIONS](AI-Soccer-Specifications-P1)
