@@ -5,3 +5,5 @@
 
 1-2. Field Dimensions
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/field_dimensions.png" width="600"></img></p>
+
+[To Next Page - Section 1 Specifications / Soccer Robot](AI_Soccer_Specifications_P2)
