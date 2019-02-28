@@ -11,4 +11,4 @@ This document is comprised of three sections:
 - Section 3 – The basic guide is provided for the development in C++ and Python programming languages.
 
 
-[To Next Page - Table of Contents](AI-Soccer-Table-of-Contents)
+[Next Page - Table of Contents](AI-Soccer-Table-of-Contents)
