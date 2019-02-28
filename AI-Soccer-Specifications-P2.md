@@ -16,4 +16,4 @@ Note that two small hemi-spherical supports (not wheels) are attached at the bot
 
 The robot specifications are summarized in the table above. Although all five robots in a team share the same dimensions, some of their other properties such as mass, maximum available velocity, etc. differ by designated roles.
 
-[To Next Page - Section 1 - SPECIFICATIONS / Soccer Ball](AI-Soccer-Specifications-P3)
+[To Next Page - Section 1 - Specifications / Soccer Ball](AI-Soccer-Specifications-P3)
