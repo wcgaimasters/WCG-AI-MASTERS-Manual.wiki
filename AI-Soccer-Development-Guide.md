@@ -1,0 +1,9 @@
+# AI SOCCER GAME
+***
+**AI Soccer** is a 5:5 robot soccer game where each participant develops an algorithm that controls five robots in a team to defeat the opponent participant algorithm. Using the skeleton programs provided, you can develop a player program in C++ or Python programming languages. The player program can use the robot and ball coordinates or the game image to determine what to do, and set the robots’ speeds to control the robot. We will assume the participant has basic knowledge of C++ or Python and will provide information specifically related to AI Soccer player program development only.
+
+***
+This document is comprised of three sections:
+- Section 1 – The specifications of the soccer field, soccer robots, and the ball are provided.
+- Section 2 – The rules applied to an AI Soccer game are described.
+- Section 3 – The basic guide is provided for the development in C++ and Python programming languages.
