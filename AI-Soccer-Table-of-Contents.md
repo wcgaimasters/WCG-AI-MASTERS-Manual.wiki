@@ -1,5 +1,5 @@
-### [Section 1 - SPECIFICATIONS](AI-Soccer-Specifications-Soccer-Field)
-1. [Soccer Field](AI-Soccer-Specifications-Soccer-Field)
+### [Section 1 - SPECIFICATIONS](AI-Soccer-Specifications-P1)
+1. [Soccer Field](AI-Soccer-Specifications-P1#1-soccer-field)
 2. Soccer Robot
 3. Soccer Ball
 ### Section 2 - RULES
