@@ -43,4 +43,4 @@ If the ball owner is the team with their goal located farther from that area, th
 When a deadlock happens in regions other than the corner and penalty areas, the game will proceed to a ball relocation.
 
 ***
-[Next Page - Section 2 - Rules / Penalty Area Fouls](AI-Soccer-Rules-P3)
+[Next Page - Section 2 - Rules / Deadlock](AI-Soccer-Rules-P3)
