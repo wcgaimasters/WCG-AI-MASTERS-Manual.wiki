@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules / Deadlock](AI-Soccer-Rules-P5)
+[Previous Page - Section 2 - Rules / Kick-off](AI-Soccer-Rules-P5)
 ***
 
 ## Section 2 - RULES
