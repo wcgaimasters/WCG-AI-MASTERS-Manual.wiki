@@ -5,7 +5,26 @@
 **2-1. Soccer Robot Roles**
 In AI Soccer, there are three roles: Goalkeeper (GK), Defender (D1 and D2), and Forward (F1 and F2). These labels will be used throughout this document to mention each robot.
 
-**[INSERT A TABLE HERE]**
+<table>
+  <tr>
+    <td></td>
+    <td><b>Goalkeeper (GK)</b></td>
+    <td><b>Defender (D1, D2)</b></td>
+    <td><b>Forward (F1, F2)</b></td>
+  </tr>
+  <tr>
+    <td><b>Team A Role Marker</b></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_GK.png" width="50"></img></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_D1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_D2.png" width="50"></img></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_F1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_F2.png" width="50"></img></td>
+  </tr>
+  <tr>
+    <td><b>Team B Role Marker</b></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_GK.png" width="50"></img></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_D1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_D2.png" width="50"></img></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_F1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_F2.png" width="50"></img></td>
+  </tr>
+</table>
 
 **2-2. Soccer Robot Dimensions**
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_dimensions.png" width="600"></img></p>
