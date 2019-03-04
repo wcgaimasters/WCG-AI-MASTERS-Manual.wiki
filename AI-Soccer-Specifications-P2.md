@@ -29,7 +29,7 @@ In AI Soccer, there are three roles: Goalkeeper (GK), Defender (D1 and D2), and 
 
 
 **2-2. Soccer Robot Dimensions**
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_dimensions.png" width="600"></img></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_dimensions.png" width="600"></img><br><b>Robot Dimensions</b></p>
 
 Note that two small hemi-spherical supports (not wheels) are attached at the bottom of the body to prevent the robot from learning. The support’s mass is negligibly small.
 
