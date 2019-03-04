@@ -1,4 +1,5 @@
 [Previous Page - Section 1 - Specifications / Soccer Robot](AI-Soccer-Specifications-P2)
+***
 
 ## Section 1 - SPECIFICATIONS
 ### 3. Soccer Ball
@@ -7,4 +8,5 @@
 
 The soccer ball is a simple sphere with diameter of 10.0 cm and mass of 18.4 g.
 
+***
 [Next Page - Section 2 - Rules](AI-Soccer-Rules-P1)
