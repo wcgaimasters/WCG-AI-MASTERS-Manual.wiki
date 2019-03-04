@@ -3,6 +3,7 @@
 ## Section 1 - SPECIFICATIONS
 ### 2. Soccer Robot
 **2-1. Soccer Robot Roles**
+
 In AI Soccer, there are three roles: Goalkeeper (GK), Defender (D1 and D2), and Forward (F1 and F2). These labels will be used throughout this document to mention each robot.
 
 <table>
@@ -26,6 +27,7 @@ In AI Soccer, there are three roles: Goalkeeper (GK), Defender (D1 and D2), and 
   </tr>
 </table>
 
+
 **2-2. Soccer Robot Dimensions**
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_dimensions.png" width="600"></img></p>
 
@@ -33,7 +35,48 @@ Note that two small hemi-spherical supports (not wheels) are attached at the bot
 
 **2-3. Soccer Robot Specifications**
 
-**[INSERT A TABLE HERE]**
+<table>
+  <tr>
+    <td></td>
+    <td><b>Goalkeeper (GK)</b></td>
+    <td><b>Defender (D1, D2)</b></td>
+    <td><b>Forward (F1, F2)</b></td>
+  </tr>
+  <tr>
+    <td><b>Robot Length/Width</b></td>
+    <td align="center" colspan="3">15 cm</td>
+  </tr>
+  <tr>
+    <td><b>Robot Height</b></td>
+    <td align="center" colspan="3">9 cm</td>
+  </tr>
+  <tr>
+    <td><b>Wheel Radius</b></td>
+    <td align="center" colspan="3">4 cm</td>
+  </tr>
+  <tr>
+    <td><b>Axle Length</b></td>
+    <td align="center" colspan="3">14 cm</td>
+  </tr>
+  <tr>
+    <td><b>Robot Body Mass</b></td>
+    <td align="center">2.5 kg</td>
+    <td align="center">2.0 kg</td>
+    <td align="center">1.5 kg</td>
+  </tr>
+  <tr>
+    <td><b>Robot Body Center of Mass</b></td>
+    <td align="center" colspan="3">1.5 cm above the ground</td>
+  </tr>
+  <tr>
+    <td><b>Wheel Mass</b></td>
+    <td align="center" colspan="3">0.5 kg per wheel</td>
+  </tr>
+  <tr>
+    <td><b>Wheel Center of Mass</b></td>
+    <td align="center" colspan="3">Center of the wheel</td>
+  </tr>
+</table>
 
 The robot specifications are summarized in the table above. Although all five robots in a team share the same dimensions, some of their other properties such as mass, maximum available velocity, etc. differ by designated roles.
 
