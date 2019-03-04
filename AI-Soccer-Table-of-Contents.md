@@ -1,5 +1,5 @@
 [Previous Page: AI Soccer Main Page](AI-Soccer-Main)
-
+***
 ### [Section 1 - SPECIFICATIONS](AI-Soccer-Specifications-P1)
 - [Soccer Field](AI-Soccer-Specifications-P1#1-soccer-field)
 - [Soccer Robot](AI-Soccer-Specifications-P2#2-soccer-robot)
@@ -20,5 +20,5 @@
 ### Section 3 - DEVELOPMENT GUIDE
 - Player Program Development Guide for C++
 - Player Program Development Guide for Python
-
+***
 [Next Page: Section 1 - Specifications](AI-Soccer-Specifications-P1)
