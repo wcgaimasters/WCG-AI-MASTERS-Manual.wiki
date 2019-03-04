@@ -1,3 +1,7 @@
+[Previous Page - Section 2 - Rules / Deadlock](AI-Soccer-Rules-P3)
+***
+
+## Section 2 - RULES
 ### 5) Penalty Area Fouls
 
 For simplicity, AI Soccer has foul rules only in the penalty area and they limit the number of robots that can be located inside the area at the same time. These rules are to prevent the defending team from totally blocking the goal or the attacking team from pushing the ball to the goal by multiple robots.
@@ -19,3 +23,6 @@ Sometimes, the soccer ball can leave the soccer field through sides of the goals
 ② If the number of robots is the same, the team with their goal located on the direction where the ball has left the field will get the ball ownership.
 
 If the ball owner is the team with their goal located on the direction where the ball has left the field, the game will proceed to a goal kick. Otherwise, the game will proceed to a corner kick.
+
+***
+[Next Page - Section 2 - Rules / Kick-off](AI-Soccer-Rules-P5)
