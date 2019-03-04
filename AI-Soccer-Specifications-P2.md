@@ -14,13 +14,13 @@ In AI Soccer, there are three roles: Goalkeeper (GK), Defender (D1 and D2), and 
     <td><b>Forward (F1, F2)</b></td>
   </tr>
   <tr>
-    <td><b>Team A Role Marker</b></td>
+    <td align="center"><b>Team A Role Marker</b></td>
     <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_GK.png" width="50"></img></td>
     <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_D1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_D2.png" width="50"></img></td>
     <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_F1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_F2.png" width="50"></img></td>
   </tr>
   <tr>
-    <td><b>Team B Role Marker</b></td>
+    <td align="center"><b>Team B Role Marker</b></td>
     <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_GK.png" width="50"></img></td>
     <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_D1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_D2.png" width="50"></img></td>
     <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_F1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_F2.png" width="50"></img></td>
@@ -43,38 +43,50 @@ Note that two small hemi-spherical supports (not wheels) are attached at the bot
     <td><b>Forward (F1, F2)</b></td>
   </tr>
   <tr>
-    <td><b>Robot Length/Width</b></td>
+    <td align="center"><b>Robot Length/Width</b></td>
     <td align="center" colspan="3">15 cm</td>
   </tr>
   <tr>
-    <td><b>Robot Height</b></td>
+    <td align="center"><b>Robot Height</b></td>
     <td align="center" colspan="3">9 cm</td>
   </tr>
   <tr>
-    <td><b>Wheel Radius</b></td>
+    <td align="center"><b>Wheel Radius</b></td>
     <td align="center" colspan="3">4 cm</td>
   </tr>
   <tr>
-    <td><b>Axle Length</b></td>
+    <td align="center"><b>Axle Length</b></td>
     <td align="center" colspan="3">14 cm</td>
   </tr>
   <tr>
-    <td><b>Robot Body Mass</b></td>
+    <td align="center"><b>Robot Body Mass</b></td>
     <td align="center">2.5 kg</td>
     <td align="center">2.0 kg</td>
     <td align="center">1.5 kg</td>
   </tr>
   <tr>
-    <td><b>Robot Body Center of Mass</b></td>
+    <td align="center"><b>Robot Body Center of Mass</b></td>
     <td align="center" colspan="3">1.5 cm above the ground</td>
   </tr>
   <tr>
-    <td><b>Wheel Mass</b></td>
-    <td align="center" colspan="3">0.5 kg per wheel</td>
+    <td align="center"><b>Wheel Mass</b></td>
+    <td align="center" colspan="3">0.15 kg per wheel</td>
   </tr>
   <tr>
-    <td><b>Wheel Center of Mass</b></td>
+    <td align="center"><b>Wheel Center of Mass</b></td>
     <td align="center" colspan="3">Center of the wheel</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Max Linear Velocity Available</b></td>
+    <td align="center">1.8 m/s</td>
+    <td align="center">2.1 m/s</td>
+    <td align="center">2.55 m/s</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Max Torque Available</b></td>
+    <td align="center">0.8 N*m</td>
+    <td align="center">1.2 N*m</td>
+    <td align="center">0.4 N*m</td>
   </tr>
 </table>
 
