@@ -6,3 +6,5 @@
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/ball_dimensions.png" width="300"></img></p>
 
 The soccer ball is a simple sphere with diameter of 10.0 cm and mass of 18.4 g.
+
+[Next Page - Section 2 - Rules](AI-Soccer-Rules-P1)
