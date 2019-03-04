@@ -10,5 +10,5 @@ This document is comprised of three sections:
 - Section 2 – The rules applied to an AI Soccer game are described.
 - Section 3 – The basic guide is provided for the development in C++ and Python programming languages.
 
-
+***
 [Next Page - Table of Contents](AI-Soccer-Table-of-Contents)
