@@ -18,9 +18,9 @@ For simplicity, AI Soccer has foul rules only in the penalty area and they limit
 
 Sometimes, the soccer ball can leave the soccer field through sides of the goals. When the ball leaves the soccer field, the game will proceed to either a goal kick or a corner kick. The ball ownership in the corner kick or the goal kick is determined as follows:
 
-① The robots that touched the ball last before the ball out are counted (sometimes two or more robots touching the ball last can happen) and the team with less number of robots counted will get the ball ownership.
+① The robots that touched the ball last before the ball out are counted (sometimes two or more robots touching the ball last can happen) and **the team with less number of robots counted will get the ball ownership**.
 
-② If the number of robots is the same, the team with their goal located on the direction where the ball has left the field will get the ball ownership.
+② If the number of robots is the same, **the team with their goal located on the direction where the ball has left the field will get the ball ownership**.
 
 If the ball owner is the team with their goal located on the direction where the ball has left the field, the game will proceed to a goal kick. Otherwise, the game will proceed to a corner kick.
 
