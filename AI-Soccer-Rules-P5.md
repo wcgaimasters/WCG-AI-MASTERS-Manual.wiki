@@ -56,6 +56,10 @@ A kick-off happens **at the beginning of each half** and **after a team made a g
     <td align="center">(0.65, 0.3)</td>
     <td align="center">π</td>
   </tr>
+  <tr>
+    <td align="center"><b>Soccer Ball</b></td>
+    <td align="center" colspan="4">(0, 0)</td>
+  <tr>
 </table>
 
 **In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
