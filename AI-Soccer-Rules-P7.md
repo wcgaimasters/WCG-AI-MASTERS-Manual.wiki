@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules / Corner Kick](AI-Soccer-Rules-P6)
+[Previous Page - Section 2 - Rules (6/9)](AI-Soccer-Rules-P6)
 ***
 
 ## Section 2 - RULES
@@ -65,4 +65,4 @@ A penalty kick can happen after either [a deadlock in penalty area](AI-Soccer-Ru
 **In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
 
 ***
-[Next Page - Section 2 - Rules / Goal Kick](AI-Soccer-Rules-P8)
+[Next Page - Section 2 - Rules (8/9)](AI-Soccer-Rules-P8)
