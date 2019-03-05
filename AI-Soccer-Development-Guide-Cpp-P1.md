@@ -25,4 +25,4 @@ Since the control period is set to 50 ms in AI Soccer, the simulation program wi
 The virtual method ‘finish()’ is called **only once** after the game is over before the player program ends. **Here, the program can save any data recorded throughout the game.** The skeleton program simply makes a text file with a dummy content.
 
 ***
-[Next Page - Section 3 - Development Guide (C++) (2/9)](AI-Soccer-Development-Guide-Cpp-P2)
+[Next Page - Section 3 - Development Guide (C++) (2/3)](AI-Soccer-Development-Guide-Cpp-P2)
