@@ -4,7 +4,7 @@
 ## Section 2 - RULES
 ### 11) Ball Relocation
 
-A ball relocation can happen after a deadlock in other regions. In the ball relocation, there are four designated relocation positions. **The ball will be relocated to the relocation position closest to the current ball position. The robots are not relocated in the ball relocation.** After the ball relocation, the game resumes and all robots can move immediately.
+A ball relocation can happen after [a deadlock in other regions](AI-Soccer-Rules-P3#4-deadlock). In the ball relocation, there are four designated relocation positions. **The ball will be relocated to the relocation position closest to the current ball position. The robots are not relocated in the ball relocation.** After the ball relocation, the game resumes and all robots can move immediately.
 
 ### 12) Robot Send Out
 
