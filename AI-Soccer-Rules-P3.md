@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules / 5:5 Robot Soccer](AI-Soccer-Rules-P2)
+[Previous Page - Section 2 - Rules (2/9)](AI-Soccer-Rules-P2)
 ***
 
 ## Section 2 - RULES
@@ -34,4 +34,4 @@ If the ball owner is the team with their goal located farther from that area, th
 When a deadlock happens in regions other than the corner and penalty areas, the game will proceed to [a ball relocation](AI-Soccer-Rules-P9#11-ball-relocation).
 
 ***
-[Next Page - Section 2 - Rules / Penalty Area Fouls](AI-Soccer-Rules-P4)
+[Next Page - Section 2 - Rules (4/9)](AI-Soccer-Rules-P4)
