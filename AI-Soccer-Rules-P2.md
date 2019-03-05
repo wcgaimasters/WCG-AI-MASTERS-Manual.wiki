@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules](AI-Soccer-Rules-P1)
+[Previous Page - Section 2 - Rules (1/9)](AI-Soccer-Rules-P1)
 ***
 
 ## Section 2 - RULES
@@ -12,4 +12,4 @@ A game is comprised of 5 minutes first half and 5 minutes second half. The first
 A goal happens when the center of the ball crosses the goal line. The score will be incremented accordingly. After a goal, the robots and ball positions will be reset and the game will resume with [a kick-off](AI-Soccer-Rules-P5#7-kick-off) by the team that lost a score.
 
 ***
-[Next Page - Section 2 - Rules / Deadlock](AI-Soccer-Rules-P3)
+[Next Page - Section 2 - Rules (3/9)](AI-Soccer-Rules-P3)
