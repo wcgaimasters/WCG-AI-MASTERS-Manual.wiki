@@ -210,5 +210,63 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td align="center" colspan="3"><b>Information Stored in Data Structure 'robot_coordinate'</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Member Variable</b></td>
+    <td align="center"><b>Data Type</b></td>
+    <td align="center"><b>Description</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>x</b></td>
+    <td>double</td>
+    <td>x-position of the robot in m</td>
+  </tr>
+  <tr>
+    <td align="center"><b>y</b></td>
+    <td>double</td>
+    <td>y-position of the robot in m</td>
+  </tr>
+  <tr>
+    <td align="center"><b>th</b></td>
+    <td>double</td>
+    <td>Orientation of the robot in rad
+<br><b>※ The value is not necessarily in range [-π, π]. Check the actual value and convert it to the range you wish to use.</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>active</b></td>
+    <td>bool</td>
+    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as kick-off, corner kick, penalty kick, and goal kick. Also, a robot cannot move when it is sent out from the field.</td>
+  </tr>
+  <tr>
+    <td align="center"><b>touch</b></td>
+    <td>bool</td>
+    <td>Indicator for whether the robot touched the soccer ball within last time frame. This value is provided since it is hard to find whether the ball and the robot are in contact through coordinates or image.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" colspan="3"><b>Information Stored in Data Structure 'ball_coordinate'</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Member Variable</b></td>
+    <td align="center"><b>Data Type</b></td>
+    <td align="center"><b>Description</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>x</b></td>
+    <td>double</td>
+    <td>x-position of the soccer ball in m</td>
+  </tr>
+  <tr>
+    <td align="center"><b>y</b></td>
+    <td>double</td>
+    <td>y-position of the soccer ball in m</td>
+  </tr>
+</table>
+
 ***
 [Next Page - Section 3 - Development Guide (C++) (3/3)](AI-Soccer-Development-Guide-Cpp-P3)
