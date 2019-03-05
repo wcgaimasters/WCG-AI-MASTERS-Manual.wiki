@@ -16,7 +16,7 @@ For simplicity, AI Soccer has foul rules only in the penalty area and they limit
 
 ### 6) Ball Out
 
-Sometimes, the soccer ball can leave the soccer field through sides of the goals. When the ball leaves the soccer field, the game will proceed to either [a goal kick](AI-Soccer-Rules-P8#10-goal-kick) or [a corner kick](AI-Soccer-Rules-P6#8-corner-kick). The ball ownership in the corner kick or the goal kick is determined as follows:
+Sometimes, the soccer ball can leave the soccer field through [sides of the goals](AI-Soccer-Rules-P1). When the ball leaves the soccer field, the game will proceed to either [a goal kick](AI-Soccer-Rules-P8#10-goal-kick) or [a corner kick](AI-Soccer-Rules-P6#8-corner-kick). The ball ownership in the corner kick or the goal kick is determined as follows:
 
 ① The robots that touched the ball last before the ball out are counted (sometimes two or more robots touching the ball last can happen) and **the team with less number of robots counted will get the ball ownership**.
 
