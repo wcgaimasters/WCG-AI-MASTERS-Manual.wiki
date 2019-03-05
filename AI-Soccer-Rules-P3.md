@@ -7,7 +7,7 @@ AI-driven robots sometimes cannot track the soccer ball correctly. In case when 
 
 To prevent deadlock states stalling the game, deadlocks are detected and handled. **In AI Soccer, a deadlock is defined as the soccer ball moving slow speed of less than 0.4 m/s for 4 seconds. Each deadlock is handled differently based on the region where the deadlock happened in the soccer field.**
 
-**4-1. Deadlock in Corner Area**
+**4-1. Deadlock in [Corner Area](AI-Soccer-Rules-P1)**
 
 When a deadlock happens in one of four corner areas, the game will proceed to [a corner kick](AI-Soccer-Rules-P6#8-corner-kick). The ball ownership in the corner kick is determined as follows:
 
@@ -17,7 +17,7 @@ When a deadlock happens in one of four corner areas, the game will proceed to [a
 
 ③ If the average distance is the same too, the team with their goal located farther from that area will get the ball ownership.
 
-**4-2. Deadlock in Penalty Area**
+**4-2. Deadlock in [Penalty Area](AI-Soccer-Rules-P1)**
 
 When a deadlock happens in one of two penalty areas, the game will proceed either to [a penalty kick](AI-Soccer-Rules-P7#9-penalty-kick) or [a goal kick](AI-Soccer-Rules-P8#10-goal-kick). The ball ownership in the penalty kick or the goal kick is determined as follows:
 
