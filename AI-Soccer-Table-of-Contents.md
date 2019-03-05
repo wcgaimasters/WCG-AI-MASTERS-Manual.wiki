@@ -17,8 +17,8 @@
 - [Goal Kick](AI-Soccer-Rules-P8#10-goal-kick)
 - [Ball Relocation](AI-Soccer-Rules-P9#11-ball-relocation)
 - [Robot Send Out](AI-Soccer-Rules-P9#12-robot-send-out)
-### Section 3 - DEVELOPMENT GUIDE
-- Player Program Development Guide for C++
-- Player Program Development Guide for Python
+### [Section 3 - DEVELOPMENT GUIDE](AI-Soccer-Development-Guide)
+- [Player Program Development Guide for C++](AI-Soccer-Development-Guide-Cpp-P1)
+- [Player Program Development Guide for Python](AI-Soccer-Development-Guide-Python-P1)
 ***
 [Next Page: Section 1 - Specifications](AI-Soccer-Specifications-P1)
