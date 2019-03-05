@@ -9,7 +9,7 @@ To prevent deadlock states stalling the game, deadlocks are detected and handled
 
 **4-1. Deadlock in Corner Area**
 
-When a deadlock happens in one of four corner areas, the game will proceed to a corner kick. The ball ownership in the corner kick is determined as follows:
+When a deadlock happens in one of four corner areas, the game will proceed to [a corner kick](AI-Soccer-Rules-P6#8-corner-kick). The ball ownership in the corner kick is determined as follows:
 
 ① The number of robots in that area of interest is counted for two teams and the team with more robots in that area will get the ball ownership.
 
@@ -19,7 +19,7 @@ When a deadlock happens in one of four corner areas, the game will proceed to a 
 
 **4-2. Deadlock in Penalty Area**
 
-When a deadlock happens in one of two penalty areas, the game will proceed either to a penalty kick or a goal kick. The ball ownership in the penalty kick or the goal kick is determined as follows:
+When a deadlock happens in one of two penalty areas, the game will proceed either to [a penalty kick](AI-Soccer-Rules-P7#9-penalty-kick) or [a goal kick](AI-Soccer-Rules-P8#10-goal-kick). The ball ownership in the penalty kick or the goal kick is determined as follows:
 
 ① The number of robots in that area of interest is counted for two teams and the team with more robots in that area will get the ball ownership.
 
@@ -27,11 +27,11 @@ When a deadlock happens in one of two penalty areas, the game will proceed eithe
 
 ③ If the average distance is the same too, the team with their goal located farther from that area will get the ball ownership.
 
-If the ball owner is the team with their goal located farther from that area, the game will proceed to a penalty kick. Otherwise, the game will proceed to a goal kick.
+If the ball owner is the team with their goal located farther from that area, the game will proceed to [a penalty kick](AI-Soccer-Rules-P7#9-penalty-kick). Otherwise, the game will proceed to [a goal kick](AI-Soccer-Rules-P8#10-goal-kick).
 
 **4-3. Deadlock in Other Regions**
 
-When a deadlock happens in regions other than the corner and penalty areas, the game will proceed to a ball relocation.
+When a deadlock happens in regions other than the corner and penalty areas, the game will proceed to [a ball relocation](AI-Soccer-Rules-P9#11-ball-relocation).
 
 ***
 [Next Page - Section 2 - Rules / Penalty Area Fouls](AI-Soccer-Rules-P4)
