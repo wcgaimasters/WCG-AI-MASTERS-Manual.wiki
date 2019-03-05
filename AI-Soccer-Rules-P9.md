@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules / Penalty Kick](AI-Soccer-Rules-P7)
+[Previous Page - Section 2 - Rules / Goal Kick](AI-Soccer-Rules-P8)
 ***
 
 ## Section 2 - RULES
@@ -12,11 +12,11 @@ Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls
 
 **After 5 seconds have passed, the robot will be moved back to the soccer field to the designated position and orientation.** In case another robot or the ball is blocking the return position, the robot will stay out of the field until the position becomes available.
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/goalkick.png" width="800"></img><br><b>Goal Kick Formation (Ball Owner: Team A)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/default.png" width="800"></img><br><b>Robot Return Positions and Orientations</b></p>
 
 <table>
   <tr>
-    <td align="center" colspan="5"><b>Goal Kick Formation Positions and Orientations</b></td>
+    <td align="center" colspan="5"><b>Robot Return Coordinates</b></td>
   </tr>
   <tr>
     <td></td>
@@ -32,39 +32,33 @@ Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls
   </tr>
   <tr>
     <td align="center"><b>D1</b></td>
-    <td align="center">(-2.5, 0.45)</td>
+    <td align="center">(-2.25, 1.0)</td>
     <td align="center">0</td>
-    <td align="center">(0.5, -0.8)</td>
+    <td align="center">(2.25, -1.0)</td>
     <td align="center">π</td>
   </tr>
   <tr>
     <td align="center"><b>D2</b></td>
-    <td align="center">(-2.5, -0.45)</td>
+    <td align="center">(-2.25, -1.0)</td>
     <td align="center">0</td>
-    <td align="center">(0.5, 0.8)</td>
+    <td align="center">(2.25, 1.0)</td>
     <td align="center">π</td>
   </tr>
   <tr>
     <td align="center"><b>F1</b></td>
-    <td align="center">(-1.5, 0.8)</td>
+    <td align="center">(-0.65, 0.3)</td>
     <td align="center">0</td>
-    <td align="center">(-0.5, -0.45)</td>
+    <td align="center">(0.65, -0.3)</td>
     <td align="center">π</td>
   </tr>
   <tr>
     <td align="center"><b>F2</b></td>
-    <td align="center">(-1.5, -0.8)</td>
+    <td align="center">(-0.65, -0.3)</td>
     <td align="center">0</td>
-    <td align="center">(-0.5, 0.45)</td>
+    <td align="center">(0.65, 0.3)</td>
     <td align="center">π</td>
   </tr>
-  <tr>
-    <td align="center"><b>Soccer Ball</b></td>
-    <td align="center" colspan="4">(-3.25, 0)</td>
-  <tr>
 </table>
 
-**In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
-
 ***
-[Next Page - Section 2 - Rules / Ball Relocation](AI-Soccer-Rules-P9)
+[Next Page - Section 3 - Development Guide](AI-Soccer-Development-Guide)
