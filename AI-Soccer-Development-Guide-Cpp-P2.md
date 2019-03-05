@@ -189,5 +189,25 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td align="center" colspan="3"><b>Information Stored in Data Structure 'coordinates'</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Member Variable</b></td>
+    <td align="center"><b>Data Type</b></td>
+    <td align="center"><b>Description</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>robots</b></td>
+    <td>std::array&lt;std::vector&lt;robot_coordinate, 5&gt;, 2&gt;</td>
+    <td>Array containing robot coordinate nested structures for [your team, opponent’s team]</td>
+  </tr>
+  <tr>
+    <td align="center"><b>ball</b></td>
+    <td>struct ball_coordinate</td>
+    <td>Nested structure</td>
+  </tr>
+</table>
 ***
 [Next Page - Section 3 - Development Guide (C++) (3/3)](AI-Soccer-Development-Guide-Cpp-P3)
