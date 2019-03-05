@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules / Kick-off](AI-Soccer-Rules-P5)
+[Previous Page - Section 2 - Rules (5/9)](AI-Soccer-Rules-P5)
 ***
 
 ## Section 2 - RULES
@@ -233,4 +233,4 @@ If the corner of interest is located farther from the ball owner team’s goal, 
 **Note that positions of some robots in two offensive corner kick formations are not vertically flipped versions of each other (all defenders and Team A’s forwards positions are switched). In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
 
 ***
-[Next Page - Section 2 - Rules / Penalty Kick](AI-Soccer-Rules-P7)
+[Next Page - Section 2 - Rules (7/9)](AI-Soccer-Rules-P7)
