@@ -2,7 +2,7 @@
 ***
 
 ## Section 2 - RULES
-### 5) Penalty Area Fouls
+### 5) [Penalty Area](AI-Soccer-Rules-P1) Fouls
 
 For simplicity, AI Soccer has foul rules only in the penalty area and they limit the number of robots that can be located inside the area at the same time. These rules are to prevent the defending team from totally blocking the goal or the attacking team from pushing the ball to the goal by multiple robots.
 
