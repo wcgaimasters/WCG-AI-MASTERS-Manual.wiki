@@ -6,6 +6,24 @@
 
 A ball relocation can happen after [a deadlock in other regions](AI-Soccer-Rules-P3#4-deadlock). In the ball relocation, there are four designated relocation positions. **The ball will be relocated to the relocation position closest to the current ball position. The robots are not relocated in the ball relocation.** After the ball relocation, the game resumes and all robots can move immediately.
 
+<table>
+  <tr>
+    <td align="center" colspan="4"><b>Ball Relocation Positions</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Position A</b></td>
+    <td align="center"><b>Position B</b></td>
+    <td align="center"><b>Position C</b></td>
+    <td align="center"><b>Position D</b></td>
+  </tr>
+  <tr>
+    <td align="center">(-1.5, 1.0)</td>
+    <td align="center">(-1.5, -1.0)</td>
+    <td align="center">(1.5, 1.0)</td>
+    <td align="center">(1.5, -1.0)</td>
+  </tr>
+</table>
+
 ### 12) Robot Send Out
 
 Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls down and cannot recover from the fall for **3 seconds**, the robot will be moved out of the soccer field (to the ball out area) and stay inactive there for **5 seconds**. Also, in very rare cases the robot can accidently leave the soccer field. The robot leaving the soccer field is immediately moved to the ball out area and stay inactive there for 5 seconds.
