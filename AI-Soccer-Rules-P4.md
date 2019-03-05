@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules / Deadlock](AI-Soccer-Rules-P3)
+[Previous Page - Section 2 - Rules (3/9)](AI-Soccer-Rules-P3)
 ***
 
 ## Section 2 - RULES
@@ -25,4 +25,4 @@ Sometimes, the soccer ball can leave the soccer field through [sides of the goal
 If the ball owner is the team with their goal located on the direction where the ball has left the field, the game will proceed to [a goal kick](AI-Soccer-Rules-P8#10-goal-kick). Otherwise, the game will proceed to [a corner kick](AI-Soccer-Rules-P6#8-corner-kick).
 
 ***
-[Next Page - Section 2 - Rules / Kick-off](AI-Soccer-Rules-P5)
+[Next Page - Section 2 - Rules (5/9)](AI-Soccer-Rules-P5)
