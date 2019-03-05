@@ -4,7 +4,7 @@
 ## Section 2 - RULES
 ### 10) Goal Kick
 
-A penalty kick can happen after either a deadlock in penalty area, penalty area fouls, or a ball out. In the goal kick, one team gets the ball ownership and initiates the game by the owner team’s GK robot kicking the ball. Within a penalty kick, no robots except the ball owner team’s GK robot can move until one of following happens:
+A penalty kick can happen after either a deadlock in penalty area, penalty area fouls, or a ball out. In the goal kick, one team gets the ball ownership and initiates the game by the owner team’s GK robot kicking the ball. Within a penalty kick, **no robots except the ball owner team’s GK robot can move** until one of following happens:
 
 ① The ball owner team’s GK robot kicks the ball.
 
