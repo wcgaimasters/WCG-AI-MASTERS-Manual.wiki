@@ -1,4 +1,4 @@
-[Previous Page - Section 1 - Specifications / Soccer Ball](AI-Soccer-Specifications-P3)
+[Previous Page - Section 1 - Specifications (3/3)](AI-Soccer-Specifications-P3)
 ***
 
 ## Section 2 - RULES
@@ -12,4 +12,4 @@ The image below defines the regions of the AI Soccer field. **These region names
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/field_regions.png" width="600"></img><br><b>Field Region Names</b></p>
 
 ***
-[Next Page - Section 2 - Rules / 5:5 Robot Soccer](AI-Soccer-Rules-P2)
+[Next Page - Section 2 - Rules (2/9)](AI-Soccer-Rules-P2)
