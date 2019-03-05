@@ -11,4 +11,5 @@ In this section, the basic guide for development of an AI Soccer player program 
 
 ***
 [Next Page - Section 3 - Development Guide (C++) (1/9)](AI-Soccer-Development-Guide-Cpp-P1)
+
 [Next Page - Section 3 - Development Guide (Python) (1/9)](AI-Soccer-Development-Guide-Python-P1)
