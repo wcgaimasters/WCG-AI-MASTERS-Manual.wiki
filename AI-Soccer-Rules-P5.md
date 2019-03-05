@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules / Penalty Area Fouls](AI-Soccer-Rules-P4)
+[Previous Page - Section 2 - Rules (4/9)](AI-Soccer-Rules-P4)
 ***
 
 ## Section 2 - RULES
@@ -65,4 +65,4 @@ A kick-off happens **at the beginning of each half** and **after a team made a g
 **In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
 
 ***
-[Next Page - Section 2 - Rules / Corner Kick](AI-Soccer-Rules-P6)
+[Next Page - Section 2 - Rules (6/9)](AI-Soccer-Rules-P6)
