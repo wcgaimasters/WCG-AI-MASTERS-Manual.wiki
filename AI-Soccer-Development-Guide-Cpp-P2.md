@@ -104,7 +104,7 @@ The first structure is ‘game_info’ structure that contains basic information
   <tr>
     <td align="center"><b>codewords</b></td>
     <td>std::vector&lt;std::size_t, 5&gt;</td>
-    <td>The hamming codes in decimal values attached as the robot identifier in the image sent to the players. The order is [GK, D1, D2, F1, F2].<br>※ Details are explained in 3-3. Image Data.</td>
+    <td>The hamming codes in decimal values attached as the robot identifier in the image sent to the players. The order is [GK, D1, D2, F1, F2].<br>※ Details are explained in <b>3-3. Image Data</b>.</td>
   </tr>
   <tr>
     <td align="center"><b>game_time</b></td>
@@ -151,7 +151,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
 <br>7. CORNERKICK – Game is going into a corner kick.
 <br>8. PENALTYKICK – Game is going into a penalty kick.
 <br>9. HALFTIME – Second half just began and game is going into a kick-off. 
-<br>10. EPISODE_END – Game just ended and a new game will start (replaces GAME_END when ‘repeat’ is true).
+<br>10. EPISODE_END – Game just ended (replaces GAME_END when ‘repeat’ is true).
 <br>※ About ‘repeat’, please refer to the online system documentation.
     </td>
   </tr>
@@ -179,12 +179,12 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   <tr>
     <td align="center"><b>subimages</b></td>
     <td>std::vector&lt;subimage&gt;</td>
-    <td>Image fragments need to be merged with previous image frame to obtain the new frame.<br>※ Details are explained in 3-3. Image Data.</td>
+    <td>Image fragments need to be merged with previous image frame to obtain the new frame.<br>※ Details are explained in <b>3-3. Image Data</b>.</td>
   </tr>
   <tr>
     <td align="center"><b>opt-coordinates</b></td>
     <td>boost::optional&lt;coordinates&gt;<br>※coordinates is a nested structure</td>
-    <td>Current robots and ball states<br>※ Although it says optional, coordinates will always be provided in this competition.<br>※ Details are explained in Table 14 Data Structure ‘coordinates’
+    <td>Current robots and ball states<br>※ Although it says optional, coordinates will always be provided in this competition.<br>※ Details are explained in Table <b>Information Stored in Data Structure ‘coordinates’</b>
     </td>
   </tr>
 </table>
