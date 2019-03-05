@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules / Goal Kick](AI-Soccer-Rules-P8)
+[Previous Page - Section 2 - Rules (8/9)](AI-Soccer-Rules-P8)
 ***
 
 ## Section 2 - RULES
