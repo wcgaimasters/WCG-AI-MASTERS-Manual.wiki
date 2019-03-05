@@ -268,5 +268,25 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
 </table>
 
+**3-3. Image Data**
+
+In AI Soccer, the images sent to the players are not the raw images but a modified image containing same field status. **The image size is 640 x 480.**
+
+[FIGURE]
+
+In the figure above, the modified images sent to the player programs are shown with a game frame (a full-game sample can be seen [here](https://youtu.be/wYn5Bgq-6go)). **The green field is replaced with a black field, the soccer ball is replaced with an orange ball, and the robot role markers are replaced with special markers.** The image on upper-left corner is sent to Team A and the image on upper-right corner is sent to Team B. Note that Team B’s image is rotated by π and the team colors are swapped.
+
+[TABLE]
+
+[TABLE]
+
+As can be seen in the table above, the player view marker is an additive color mixture of a red-colored or blue-colored team marker and a green-colored role marker. **Thus, by putting a mask on each of RGB channels, the player view marker can be separated back to a team marker and a role marker.**
+
+From the ∏–shaped team marker, you can determine whether the robot is your robot (red) or opponent’s robot (blue). Also, you can determine the robot’s position and orientation by how the shape is positioned and oriented in the frame image.
+
+From the green-colored role marker, you can identify which robot it is. 9-bit Hamming code schema was used to generate the five distinguishable patterns. For example, the binary Hamming code for F2 robot is ‘110110101’. The square role marker is sliced into 9 small squares. From the highest bit to the lowest bit, the bits are assigned to the small squares located on upper row’s left to right, middle row’s left to right, and lower row’s left to right. Each small square is colored green if the corresponding bit is 1 and colored black if the corresponding bit is 0.
+
+**In AI Soccer, image frames are sent in fragments in order to save the communication bandwith. To use images, please check ‘update()’ implementation in [general_image-fetch_cpp](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_cpp/general_image-fetch.cpp) example to adopt the recombination method.**
+
 ***
 [Next Page - Section 3 - Development Guide (C++) (3/3)](AI-Soccer-Development-Guide-Cpp-P3)
