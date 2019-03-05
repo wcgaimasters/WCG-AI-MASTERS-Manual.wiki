@@ -209,5 +209,6 @@ The second structure is ‘frame’ structure that contains each game frame’s 
     <td>Nested structure</td>
   </tr>
 </table>
+
 ***
 [Next Page - Section 3 - Development Guide (C++) (3/3)](AI-Soccer-Development-Guide-Cpp-P3)
