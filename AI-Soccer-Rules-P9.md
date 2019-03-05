@@ -26,7 +26,7 @@ A ball relocation can happen after [a deadlock in other regions](AI-Soccer-Rules
 
 ### 12) Robot Send Out
 
-Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls down and cannot recover from the fall for **3 seconds**, the robot will be moved out of the soccer field (to the ball out area) and stay inactive there for **5 seconds**. Also, in very rare cases the robot can accidently leave the soccer field. The robot leaving the soccer field is immediately moved to the ball out area and stay inactive there for 5 seconds.
+Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls down and cannot recover from the fall for **3 seconds**, the robot will be moved out of the soccer field (to [the ball out area](AI-Soccer-Rules-P1)) and stay inactive there for **5 seconds**. Also, in very rare cases the robot can accidently leave the soccer field. The robot leaving the soccer field is immediately moved to the ball out area and stay inactive there for 5 seconds.
 
 **After 5 seconds have passed, the robot will be moved back to the soccer field to the designated position and orientation.** In case another robot or the ball is blocking the return position, the robot will stay out of the field until the position becomes available.
 
