@@ -169,7 +169,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   <tr>
     <td align="center"><b>ball_ownership</b></td>
     <td>bool</td>
-    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as kick-off, corner kick, penalty kick, and goal kick<br>※ This value does not mean anything in non-special states.</td>
+    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as kick-off, corner kick, penalty kick, and goal kick<br>※ This value does not mean anything in default state.</td>
   </tr>
   <tr>
     <td align="center"><b>half_passed</b></td>
