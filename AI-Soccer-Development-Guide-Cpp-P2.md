@@ -149,7 +149,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
 <br>5. DEADLOCK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P9#11-ball-relocation">A ball relocation</a> happened.
 <br>6. GOALKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">a goal kick</a>.
 <br>7. CORNERKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">a corner kick</a>.
-<br>8. PENALTYKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/(AI-Soccer-Rules-P7#9-penalty-kick">a penalty kick</a>.
+<br>8. PENALTYKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">a penalty kick</a>.
 <br>9. HALFTIME – Second half just began and game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">a kick-off</a>. 
 <br>10. EPISODE_END – Game just ended (replaces GAME_END when ‘repeat’ is true).
 <br>※ About ‘repeat’, please refer to the online system documentation.
@@ -163,13 +163,13 @@ The second structure is ‘frame’ structure that contains each game frame’s 
 <br>1. STATE_KICKOFF – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">Kick-off</a> state
 <br>2. STATE_GOALKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">Goal kick</a> state
 <br>3. STATE_CORNERKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">Corner kick</a> state
-<br>4. STATE_PENALTYKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/(AI-Soccer-Rules-P7#9-penalty-kick">Penalty kick</a> state
+<br>4. STATE_PENALTYKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">Penalty kick</a> state
     </td>
   </tr>
   <tr>
     <td align="center"><b>ball_ownership</b></td>
     <td>bool</td>
-    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/(AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a><br>※ This value does not mean anything in default state.</td>
+    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a><br>※ This value does not mean anything in default state.</td>
   </tr>
   <tr>
     <td align="center"><b>half_passed</b></td>
@@ -238,7 +238,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   <tr>
     <td align="center"><b>active</b></td>
     <td>bool</td>
-    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/(AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/(AI-Soccer-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
+    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
   </tr>
   <tr>
     <td align="center"><b>touch</b></td>
