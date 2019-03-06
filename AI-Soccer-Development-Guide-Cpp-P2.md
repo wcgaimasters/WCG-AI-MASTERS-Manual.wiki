@@ -276,8 +276,53 @@ In AI Soccer, the images sent to the players are not the raw images but a modifi
 
 In the figure above, the modified images sent to the player programs are shown with a game frame (a full-game sample can be seen [here](https://youtu.be/wYn5Bgq-6go)). **The green field is replaced with a black field, the soccer ball is replaced with an orange ball, and the robot role markers are replaced with special markers.** The image on upper-left corner is sent to Team A and the image on upper-right corner is sent to Team B. Note that Team B’s image is rotated by π and the team colors are swapped.
 
-[TABLE]
+<table>
+  <tr>
+    <td></td>
+    <td align="center"><b>Your Team</b></td>
+    <td align="center"><b>Opponent's Team</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Team Marker</b></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red.png" width="100"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue.png" width="100"></td>
+  </tr>
+</table>
 
+<table>
+  <tr>
+    <td></td>
+    <td align="center"><b>GK</b></td>
+    <td align="center"><b>D1</b></td>
+    <td align="center"><b>D2</b></td>
+    <td align="center"><b>F1</b></td>
+    <td align="center"><b>F2</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Role Marker</b></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/GK.png" width="100"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/D1.png" width="100"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/D2.png" width="100"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/F1.png" width="100"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/F2.png" width="100"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Hamming Code</b></td>
+    <td align="center">000000000</td>
+    <td align="center">000011111</td>
+    <td align="center">011100011</td>
+    <td align="center">101101100</td>
+    <td align="center">110110101</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Decimal Value</b></td>
+    <td align="center">0</td>
+    <td align="center">31</td>
+    <td align="center">227</td>
+    <td align="center">364</td>
+    <td align="center">437</td>
+  </tr>
+</table>
 [TABLE]
 
 As can be seen in the table above, the player view marker is an additive color mixture of a red-colored or blue-colored team marker and a green-colored role marker. **Thus, by putting a mask on each of RGB channels, the player view marker can be separated back to a team marker and a role marker.**
