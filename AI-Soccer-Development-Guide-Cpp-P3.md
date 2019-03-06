@@ -15,9 +15,9 @@ Once the wheel velocities are requested, the simulator program keeps the same wh
 
 ① The player program sends a new set of wheel velocities. In this case, the wheel velocities are updated accordingly.
 
-② The game enters in special states such as kick-off, corner kick, penalty kick and goal kick. In this case, the wheel velocities of all robots are set to zero. Then, the wheel velocities of the robot that is allowed to move in the state can be updated again when the special state begins. The wheel velocities of remaining robots can be updated again when the special state ends.
+② The game enters in special states such as [kick-off](AI-Soccer-Rules-P5#7-kick-off), [corner kick](AI-Soccer-Rules-P6#8-corner-kick), [penalty kick](AI-Soccer-Rules-P7#9-penalty-kick) and [goal kick](AI-Soccer-Rules-P8#10-goal-kick). In this case, the wheel velocities of all robots are set to zero. Then, the wheel velocities of the robot that is allowed to move in the state can be updated again when the special state begins. The wheel velocities of remaining robots can be updated again when the special state ends.
 
-③ The robot is sent out from the field. In this case, that robot’s wheel velocities are set to zero. The wheel velocities can be updated again when the robot returns to the field.
+③ The robot is [sent out](AI-Soccer-Rules-P9#12-robot-send-out) from the field. In this case, that robot’s wheel velocities are set to zero. The wheel velocities can be updated again when the robot returns to the field.
 
 ***
 **END OF DOCUMENT**
