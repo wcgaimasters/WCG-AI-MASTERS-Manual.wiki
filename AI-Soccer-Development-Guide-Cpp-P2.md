@@ -142,15 +142,15 @@ The second structure is ‘frame’ structure that contains each game frame’s 
     <td>std::size_t (enumeration)</td>
     <td>Reason for the game pause before current frame<br>The value can be one of following enumerations:
 <br>0. NONE – No pause happened.
-<br>1. GAME_START – Game just began and the game is going into a kick-off.
-<br>2. SCORE_MYTEAM – Your team scored and the game is going into a kick-off.
-<br>3. SCORE_OPPONENT – Opponent’s team scored and the game is going into a kick-off.
+<br>1. GAME_START – Game just began and the game is going into [a kick-off](AI-Soccer-Rules-P5#7-kick-off).
+<br>2. SCORE_MYTEAM – Your team scored and the game is going into [a kick-off](AI-Soccer-Rules-P5#7-kick-off).
+<br>3. SCORE_OPPONENT – Opponent’s team scored and the game is going into [a kick-off](AI-Soccer-Rules-P5#7-kick-off).
 <br>4. GAME_END – Game just ended.
-<br>5. DEADLOCK – A ball relocation happened.
-<br>6. GOALKICK – Game is going into a goal kick.
-<br>7. CORNERKICK – Game is going into a corner kick.
-<br>8. PENALTYKICK – Game is going into a penalty kick.
-<br>9. HALFTIME – Second half just began and game is going into a kick-off. 
+<br>5. DEADLOCK – [A ball relocation](AI-Soccer-Rules-P9#11-ball-relocation) happened.
+<br>6. GOALKICK – Game is going into [a goal kick](AI-Soccer-Rules-P8#10-goal-kick).
+<br>7. CORNERKICK – Game is going into [a corner kick](AI-Soccer-Rules-P6#8-corner-kick).
+<br>8. PENALTYKICK – Game is going into [a penalty kick](AI-Soccer-Rules-P7#9-penalty-kick).
+<br>9. HALFTIME – Second half just began and game is going into [a kick-off](AI-Soccer-Rules-P5#7-kick-off). 
 <br>10. EPISODE_END – Game just ended (replaces GAME_END when ‘repeat’ is true).
 <br>※ About ‘repeat’, please refer to the online system documentation.
     </td>
@@ -160,16 +160,16 @@ The second structure is ‘frame’ structure that contains each game frame’s 
     <td>std::size_t (enumeration)</td>
     <td>Current game state<br>The value can be one of following enumerations:
 <br>0. STATE_DEFAULT – Default state
-<br>1. STATE_KICKOFF – Kick-off state
-<br>2. STATE_GOALKICK – Goal kick state
-<br>3. STATE_CORNERKICK – Corner kick state
-<br>4. STATE_PENALTYKICK – Penalty kick state
+<br>1. STATE_KICKOFF – [Kick-off](AI-Soccer-Rules-P5#7-kick-off) state
+<br>2. STATE_GOALKICK – [Goal kick](AI-Soccer-Rules-P8#10-goal-kick) state
+<br>3. STATE_CORNERKICK – [Corner kick](AI-Soccer-Rules-P6#8-corner-kick) state
+<br>4. STATE_PENALTYKICK – [Penalty kick](AI-Soccer-Rules-P7#9-penalty-kick) state
     </td>
   </tr>
   <tr>
     <td align="center"><b>ball_ownership</b></td>
     <td>bool</td>
-    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as kick-off, corner kick, penalty kick, and goal kick<br>※ This value does not mean anything in default state.</td>
+    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as [kick-off](AI-Soccer-Rules-P5#7-kick-off), [corner kick](AI-Soccer-Rules-P6#8-corner-kick), [penalty kick](AI-Soccer-Rules-P7#9-penalty-kick), and [goal kick](AI-Soccer-Rules-P8#10-goal-kick)<br>※ This value does not mean anything in default state.</td>
   </tr>
   <tr>
     <td align="center"><b>half_passed</b></td>
@@ -183,7 +183,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
   <tr>
     <td align="center"><b>opt-coordinates</b></td>
-    <td>boost::optional&lt;coordinates&gt;<br>※coordinates is a nested structure</td>
+    <td>boost::optional&lt;coordinates&gt;<br>※**coordinates** is a nested structure</td>
     <td>Current robots and ball states<br>※ Although it says optional, coordinates will always be provided in this competition.<br>※ Details are explained in Table <b>Information Stored in Data Structure ‘coordinates’</b>
     </td>
   </tr>
@@ -238,7 +238,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   <tr>
     <td align="center"><b>active</b></td>
     <td>bool</td>
-    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as kick-off, corner kick, penalty kick, and goal kick. Also, a robot cannot move when it is sent out from the field.</td>
+    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as [kick-off](AI-Soccer-Rules-P5#7-kick-off), [corner kick](AI-Soccer-Rules-P6#8-corner-kick), [penalty kick](AI-Soccer-Rules-P7#9-penalty-kick), and [goal kick](AI-Soccer-Rules-P8#10-goal-kick). Also, a robot cannot move when it is [sent out](AI-Soccer-Rules-P9#12-robot-send-out) from the field.</td>
   </tr>
   <tr>
     <td align="center"><b>touch</b></td>
