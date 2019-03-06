@@ -284,8 +284,8 @@ In the figure above, the modified images sent to the player programs are shown w
   </tr>
   <tr>
     <td align="center"><b>Team Marker</b></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red.png" width="100"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue.png" width="100"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue.png" width="80"></td>
   </tr>
 </table>
 
@@ -300,11 +300,11 @@ In the figure above, the modified images sent to the player programs are shown w
   </tr>
   <tr>
     <td align="center"><b>Role Marker</b></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/GK.png" width="100"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/D1.png" width="100"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/D2.png" width="100"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/F1.png" width="100"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/F2.png" width="100"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/GK.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/D1.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/D2.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/F1.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/F2.png" width="80"></td>
   </tr>
   <tr>
     <td align="center"><b>Hamming Code</b></td>
