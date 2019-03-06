@@ -324,7 +324,7 @@ In the figure above, the modified images sent to the player programs are shown w
   </tr>
 </table>
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/marker_construction.png" width="400"></img><br><b>AI Soccer with Player Views Shown</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/marker_construction.png" width="400"></img><br><b>Marker Construction</b></p>
 
 As can be seen in the table above, the player view marker is an additive color mixture of a red-colored or blue-colored team marker and a green-colored role marker. **Thus, by putting a mask on each of RGB channels, the player view marker can be separated back to a team marker and a role marker.**
 
