@@ -272,7 +272,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
 
 In AI Soccer, the images sent to the players are not the raw images but a modified image containing same field status. **The image size is 640 x 480.**
 
-[FIGURE]
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_view.png" width="800"></img><br><b>AI Soccer with Player Views Shown</b></p>
 
 In the figure above, the modified images sent to the player programs are shown with a game frame (a full-game sample can be seen [here](https://youtu.be/wYn5Bgq-6go)). **The green field is replaced with a black field, the soccer ball is replaced with an orange ball, and the robot role markers are replaced with special markers.** The image on upper-left corner is sent to Team A and the image on upper-right corner is sent to Team B. Note that Team B’s image is rotated by π and the team colors are swapped.
 
