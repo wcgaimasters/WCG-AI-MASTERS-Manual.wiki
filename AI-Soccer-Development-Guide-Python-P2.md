@@ -113,10 +113,9 @@ The first dictionary is ‘info’ dictionary that contains basic information ab
   </tr>
 </table>
 
-**3-2. Frame Data Structure ‘frame’**
+**3-2. Frame Dictionary ‘f’**
 
-The second structure is ‘frame’ structure that contains each game frame’s information. **The information held in this structure are the values that change throughout the game such as the robot and ball coordinates. Therefore, new ‘frame’ is introduced as the input data structure whenever ‘update()’ is called
-(i.e. f.opt_coordinates->robots[0][0].x contains your team’s GK robot’s x-position).**
+The second dictionary is ‘f’ dictionary that contains each game frame’s information. The information held in this dictionary are the values that change throughout the game such as the robot and ball coordinates. Therefore, new ‘f’ is introduced as the input data structure whenever ‘on_event()’ is called (i.e. f[‘coordinates’][0][0][0] contains your team’s GK robot’s x-position).
 
 <table>
   <tr>
@@ -129,17 +128,17 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
   <tr>
     <td align="center"><b>time</b></td>
-    <td>double</td>
+    <td>float</td>
     <td>Current game time in s</td>
   </tr>
   <tr>
     <td align="center"><b>score</b></td>
-    <td>std::array&lt;std::size_t, 2&gt;</td>
+    <td>list of ints (length 2)</td>
     <td>Current scores of [your team, opponent's team]</td>
   </tr>
   <tr>
     <td align="center"><b>reset_reason</b></td>
-    <td>std::size_t (enumeration)</td>
+    <td>int (enumeration)</td>
     <td>Reason for the game pause before current frame<br>The value can be one of following enumerations:
 <br>0. NONE – No pause happened.
 <br>1. GAME_START – Game just began and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">a kick-off</a>.
@@ -157,7 +156,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
   <tr>
     <td align="center"><b>game_state</b></td>
-    <td>std::size_t (enumeration)</td>
+    <td>int (enumeration)</td>
     <td>Current game state<br>The value can be one of following enumerations:
 <br>0. STATE_DEFAULT – Default state
 <br>1. STATE_KICKOFF – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">Kick-off</a> state
@@ -178,14 +177,19 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
   <tr>
     <td align="center"><b>subimages</b></td>
-    <td>std::vector&lt;subimage&gt;</td>
+    <td>list of items</td>
     <td>Image fragments need to be merged with previous image frame to obtain the new frame.<br>※ Details are explained in <b>3-3. Image Data</b>.</td>
   </tr>
   <tr>
-    <td align="center"><b>opt-coordinates</b></td>
-    <td>boost::optional&lt;coordinates&gt;<br>※**coordinates** is a nested structure</td>
-    <td>Current robots and ball states<br>※ Although it says optional, coordinates will always be provided in this competition.<br>※ Details are explained in Table <b>Information Stored in Data Structure ‘coordinates’</b>
+    <td align="center"><b>coordinates</b></td>
+    <td>list of [your team coordinates list, opponent team coordinates list, ball coordinate list]</td>
+    <td>Current robots and ball states<br>※ Although it says optional, coordinates will always be provided in this competition.<br>※ Details are explained in Tables below
     </td>
+  </tr>
+  <tr>
+    <td align="center"><b>EOF</b></td>
+    <td>bool</td>
+    <td>Marker for the end of frame</td>
   </tr>
 </table>
 
