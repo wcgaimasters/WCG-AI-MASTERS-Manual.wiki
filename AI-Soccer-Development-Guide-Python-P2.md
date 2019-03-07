@@ -119,7 +119,7 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
 
 <table>
   <tr>
-    <td align="center" colspan="3"><b>Information Stored in Data Structure 'frame'</b></td>
+    <td align="center" colspan="3"><b>Information Stored in Dictionary 'f'</b></td>
   </tr>
   <tr>
     <td align="center"><b>Member Variable</b></td>
@@ -195,57 +195,72 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
 
 <table>
   <tr>
-    <td align="center" colspan="3"><b>Information Stored in Data Structure 'coordinates'</b></td>
-  </tr>
+    <td align="center" colspan="3"><b>Information Stored in List 'your team coordinates' or 'opponent team coordinates'</b></td>
+  </tr>.
   <tr>
-    <td align="center"><b>Member Variable</b></td>
+    <td align="center"><b>Index</b></td>
     <td align="center"><b>Data Type</b></td>
     <td align="center"><b>Description</b></td>
   </tr>
   <tr>
-    <td align="center"><b>robots</b></td>
-    <td>std::array&lt;std::vector&lt;robot_coordinate, 5&gt;, 2&gt;</td>
-    <td>Array containing robot coordinate nested structures for [your team, opponent’s team]</td>
+    <td align="center"><b>[0]</b></td>
+    <td>robot coordinate list</td>
+    <td>GK robot's coordinate</td>
   </tr>
   <tr>
-    <td align="center"><b>ball</b></td>
-    <td>struct ball_coordinate</td>
-    <td>Nested structure</td>
+    <td align="center"><b>[1]</b></td>
+    <td>robot coordinate list</td>
+    <td>D1 robot's coordinate</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[2]</b></td>
+    <td>robot coordinate list</td>
+    <td>D2 robot's coordinate</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[3]</b></td>
+    <td>robot coordinate list</td>
+    <td>F1 robot's coordinate</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[4]</b></td>
+    <td>robot coordinate list</td>
+    <td>F2 robot's coordinate</td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td align="center" colspan="3"><b>Information Stored in Data Structure 'robot_coordinate'</b></td>
+    <td align="center" colspan="3"><b>Information Stored in List 'robot_coordinate'</b></td>
   </tr>
   <tr>
-    <td align="center"><b>Member Variable</b></td>
+    <td align="center"><b>Index</b></td>
     <td align="center"><b>Data Type</b></td>
     <td align="center"><b>Description</b></td>
   </tr>
   <tr>
-    <td align="center"><b>x</b></td>
-    <td>double</td>
+    <td align="center"><b>[0]</b></td>
+    <td>float</td>
     <td>x-position of the robot in m</td>
   </tr>
   <tr>
-    <td align="center"><b>y</b></td>
-    <td>double</td>
+    <td align="center"><b>[1]</b></td>
+    <td>float</td>
     <td>y-position of the robot in m</td>
   </tr>
   <tr>
-    <td align="center"><b>th</b></td>
-    <td>double</td>
+    <td align="center"><b>[2]</b></td>
+    <td>float</td>
     <td>Orientation of the robot in rad
 <br><b>※ The value is not necessarily in range [-π, π]. Check the actual value and convert it to the range you wish to use.</b></td>
   </tr>
   <tr>
-    <td align="center"><b>active</b></td>
+    <td align="center"><b>[3]</b></td>
     <td>bool</td>
     <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
   </tr>
   <tr>
-    <td align="center"><b>touch</b></td>
+    <td align="center"><b>[4]</b></td>
     <td>bool</td>
     <td>Indicator for whether the robot touched the soccer ball within last time frame. This value is provided since it is hard to find whether the ball and the robot are in contact through coordinates or image.</td>
   </tr>
@@ -253,21 +268,21 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
 
 <table>
   <tr>
-    <td align="center" colspan="3"><b>Information Stored in Data Structure 'ball_coordinate'</b></td>
+    <td align="center" colspan="3"><b>Information Stored in List 'ball_coordinate'</b></td>
   </tr>
   <tr>
-    <td align="center"><b>Member Variable</b></td>
+    <td align="center"><b>Index</b></td>
     <td align="center"><b>Data Type</b></td>
     <td align="center"><b>Description</b></td>
   </tr>
   <tr>
-    <td align="center"><b>x</b></td>
-    <td>double</td>
+    <td align="center"><b>[0]</b></td>
+    <td>float</td>
     <td>x-position of the soccer ball in m</td>
   </tr>
   <tr>
-    <td align="center"><b>y</b></td>
-    <td>double</td>
+    <td align="center"><b>[1]</b></td>
+    <td>float</td>
     <td>y-position of the soccer ball in m</td>
   </tr>
 </table>
