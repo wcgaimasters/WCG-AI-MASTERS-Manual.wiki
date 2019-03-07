@@ -8,7 +8,7 @@
 This document is comprised of three sections:
 - [Section 1](AI-Soccer-Specifications-P1) – The specifications of the soccer field, soccer robots, and the ball are provided.
 - [Section 2](AI-Soccer-Rules-P1) – The rules applied to an AI Soccer game are described.
-- Section 3 – The basic guide is provided for the development in C++ and Python programming languages.
+- [Section 3](AI-Soccer-Development-Guide) – The basic guide is provided for the development in C++ and Python programming languages.
 
 ***
 [Next Page - Table of Contents](AI-Soccer-Table-of-Contents)
