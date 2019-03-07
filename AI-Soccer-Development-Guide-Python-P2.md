@@ -115,7 +115,7 @@ The first dictionary is ‘info’ dictionary that contains basic information ab
 
 **3-2. Frame Dictionary ‘f’**
 
-The second dictionary is ‘f’ dictionary that contains each game frame’s information. The information held in this dictionary are the values that change throughout the game such as the robot and ball coordinates. Therefore, new ‘f’ is introduced as the input data structure whenever ‘on_event()’ is called (i.e. f[‘coordinates’][0][0][0] contains your team’s GK robot’s x-position).
+The second dictionary is ‘f’ dictionary that contains each game frame’s information. **The information held in this dictionary are the values that change throughout the game such as the robot and ball coordinates. Therefore, new ‘f’ is introduced as the input data structure whenever ‘on_event()’ is called (i.e. f[‘coordinates’][0][0][0] contains your team’s GK robot’s x-position).**
 
 <table>
   <tr>
