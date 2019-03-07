@@ -19,6 +19,14 @@
 - [Robot Send Out](AI-Soccer-Rules-P9#12-robot-send-out)
 ### [Section 3 - DEVELOPMENT GUIDE](AI-Soccer-Development-Guide)
 - [Player Program Development Guide for C++](AI-Soccer-Development-Guide-Cpp-P1)
+   - [Communication Module](AI-Soccer-Development-Guide-Cpp-P1#1-communication-module)
+   - [Virtual Methods](AI-Soccer-Development-Guide-Cpp-P1#2-virtual-methods)
+   - [Data Provided by the Simulation Program](AI-Soccer-Development-Guide-Cpp-P2#3-data-provided-by-the-simulation-program)
+   - [Robot Control Signal](AI-Soccer-Development-Guide-Cpp-P3#4-robot-control-signal)
 - [Player Program Development Guide for Python](AI-Soccer-Development-Guide-Python-P1)
+   - [Communication Module]
+   - [Virtual Methods]
+   - [Data Provided by the Simulation Program]
+   - [Robot Control Signal]
 ***
 [Next Page: Section 1 - Specifications](AI-Soccer-Specifications-P1)
