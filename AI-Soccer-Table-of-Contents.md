@@ -26,7 +26,7 @@
 - [Player Program Development Guide for Python](AI-Soccer-Development-Guide-Python-P1)
    - [Communication Module](AI-Soccer-Development-Guide-Python-P1#1-communication-module)
    - [Virtual Methods](AI-Soccer-Development-Guide-Python-P1#2-virtual-methods)
-   - [Data Provided by the Simulation Program]
-   - [Robot Control Signal]
+   - [Data Provided by the Simulation Program](AI-Soccer-Development-Guide-Python-P2#3-data-provided-by-the-simulation-program)
+   - [Robot Control Signal](AI-Soccer-Development-Guide-Python-P3#4-robot-control-signal)
 ***
 [Next Page: Section 1 - Specifications](AI-Soccer-Specifications-P1)
