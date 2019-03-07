@@ -20,52 +20,52 @@ In AI Soccer, the robots can move with two wheels attached on their sides ([2-2 
   </tr>
   <tr>
     <td align="center"><b>[0]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of GK's left wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[1]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of GK's right wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[2]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of D1's left wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[3]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of D1's right wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[4]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of D2's left wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[5]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of D2's right wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[6]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of F1's left wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[7]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of F1's right wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[8]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of F2's left wheel</td>
   </tr>
   <tr>
     <td align="center"><b>[9]</b></td>
-    <td>float</td>
+    <td>double</td>
     <td>Linear wheel velocity of F2's right wheel</td>
   </tr>
 </table>
