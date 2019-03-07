@@ -1,7 +1,7 @@
 [Previous Page - Section 3 - Development Guide (Python) (1/3)](AI-Soccer-Development-Guide-Python-P1)
 ***
 
-## Section 3 - Player Program Development Guide (C++)
+## Section 3 - Player Program Development Guide (Python)
 
 > **In AI Soccer, the data provided by the simulation program are pre-modified in a way that you do not need to consider whether you are Team A or Team B. All coordinates and images are rotated by π and the robot marker colors are swapped to make your team Red and located on the left side of the field. You can always assume that your team is Red and located on the left side whether you are Team A or Team B, or whether it is first half or second half.**
 
