@@ -1,10 +1,10 @@
-[Previous Page - Section 1 - Specifications (1/3)](AI-Soccer-Specifications-P1)
+[Previous Page - Section 1 - Specifications (1/3)](WCG-AI-Masters-Specifications-P1)
 ***
 ## Section 1 - SPECIFICATIONS
 ### 2. Soccer Robot
 **2-1. Soccer Robot Roles**
 
-In AI Soccer, there are three roles: Goalkeeper (GK), Defender (D1 and D2), and Forward (F1 and F2). These labels will be used throughout this document to mention each robot.
+In WCG AI Masters, there are three roles: Goalkeeper (GK), Defender (D1 and D2), and Forward (F1 and F2). These labels will be used throughout this document to mention each robot.
 
 <table>
   <tr>
@@ -93,4 +93,4 @@ Note that two small hemi-spherical supports (not wheels) are attached at the bot
 The robot specifications are summarized in the table above. Although all five robots in a team share the same dimensions, some of their other properties such as mass, maximum available velocity, etc. differ by designated roles.
 
 ***
-[Next Page - Section 1 - Specifications (3/3)](AI-Soccer-Specifications-P3)
+[Next Page - Section 1 - Specifications (3/3)](WCG-AI-Masters-Specifications-P3)
