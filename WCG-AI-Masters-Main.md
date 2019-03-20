@@ -7,7 +7,7 @@
 ***
 This document is comprised of three sections:
 - [Section 1](AI-Soccer-Specifications-P1) – The specifications of the soccer field, soccer robots, and the ball are provided.
-- [Section 2](AI-Soccer-Rules-P1) – The rules applied to an WCG AI Masters game are described.
+- [Section 2](AI-Soccer-Rules-P1) – The rules applied to a WCG AI Masters game are described.
 - [Section 3](AI-Soccer-Development-Guide) – The basic guide is provided for the development in C++ and Python programming languages.
 
 ***
