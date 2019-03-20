@@ -1,4 +1,4 @@
-[Previous Page - Section 2 - Rules (4/9)](AI-Soccer-Rules-P4)
+[Previous Page - Section 2 - Rules (4/9)](WCG-AI-Masters-Rules-P4)
 ***
 
 ## Section 2 - RULES
@@ -8,7 +8,7 @@ A kick-off happens **at the beginning of each half** and **after a team made a g
 
 ① The ball leaves the center circle.
 
-② 3 seconds have been passed without the ball leaving [the center circle](AI-Soccer-Rules-P1).
+② 3 seconds have been passed without the ball leaving [the center circle](WCG-AI-Masters-Rules-P1).
 
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/kickoff.png" width="800"></img><br><b>Kick-off Formation (Ball Owner: Team A)</b></p>
 
@@ -65,4 +65,4 @@ A kick-off happens **at the beginning of each half** and **after a team made a g
 **In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
 
 ***
-[Next Page - Section 2 - Rules (6/9)](AI-Soccer-Rules-P6)
+[Next Page - Section 2 - Rules (6/9)](WCG-AI-Masters-Rules-P6)
