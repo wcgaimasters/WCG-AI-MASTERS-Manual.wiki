@@ -1,13 +1,13 @@
-[AI Soccer - Main Page](AI-Soccer-Main)
+[WCG AI Masters - Main Page](WCG-AI-Masters-Main)
 
-[AI Soccer - Table of Contents](AI-Soccer-Table-of-Contents)
+[WCG AI Masters - Table of Contents](WCG-AI-Masters-Table-of-Contents)
 
-[AI Soccer - Section 1 SPECIFICATIONS](AI-Soccer-Specifications-P1)
+[WCG AI Masters - Section 1 SPECIFICATIONS](WCG-AI-Masters-Specifications-P1)
 
-[AI Soccer - Section 2 RULES](AI-Soccer-Rules-P1)
+[WCG AI Masters - Section 2 RULES](WCG-AI-Masters-Rules-P1)
 
-[AI Soccer - Section 3 DEVELOPMENT GUIDE](AI-Soccer-Development-Guide)
+[WCG AI Masters - Section 3 DEVELOPMENT GUIDE](WCG-AI-Masters-Development-Guide)
 
-[AI Soccer - Player Program Development Guide for C++](AI-Soccer-Development-Guide-Cpp-P1)
+[WCG AI Masters - Player Program Development Guide for C++](WCG-AI-Masters-Development-Guide-Cpp-P1)
 
-[AI Soccer - Player Program Development Guide for Python](AI-Soccer-Development-Guide-Python-P1)
+[WCG AI Masters - Player Program Development Guide for Python](WCG-AI-Masters-Development-Guide-Python-P1)
