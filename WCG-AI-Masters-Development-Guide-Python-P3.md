@@ -1,13 +1,13 @@
-[Previous Page - Section 3 - Development Guide (Python) (2/3)](AI-Soccer-Development-Guide-Python-P2)
+[Previous Page - Section 3 - Development Guide (Python) (2/3)](WCG-AI-Masters-Development-Guide-Python-P2)
 ***
 
 ## Section 3 - Player Program Development Guide (Python)
 
-> **In AI Soccer, the data provided by the simulation program are pre-modified in a way that you do not need to consider whether you are Team A or Team B. All coordinates and images are rotated by π and the robot marker colors are swapped to make your team Red and located on the left side of the field. You can always assume that your team is Red and located on the left side whether you are Team A or Team B, or whether it is first half or second half.**
+> **In WCG AI Masters, the data provided by the simulation program are pre-modified in a way that you do not need to consider whether you are Team A or Team B. All coordinates and images are rotated by π and the robot marker colors are swapped to make your team Red and located on the left side of the field. You can always assume that your team is Red and located on the left side whether you are Team A or Team B, or whether it is first half or second half.**
 
 ### 4) Robot Control Signal
 
-In AI Soccer, the robots can move with two wheels attached on their sides ([2-2 Soccer Robot Dimensions](AI-Soccer-Specifications-P2#2-soccer-robot)). The wheel control method ‘set_wheel()’ method can be called by the player program to request the simulation program to set the wheel velocities to desired values. As the input to the method, **a list of 10 float values should be provided**. **Each value corresponds to each robot’s left or right wheel’s velocity in m/s.**
+In WCG AI Masters, the robots can move with two wheels attached on their sides ([2-2 Soccer Robot Dimensions](WCG-AI-Masters-Specifications-P2#2-soccer-robot)). The wheel control method ‘set_wheel()’ method can be called by the player program to request the simulation program to set the wheel velocities to desired values. As the input to the method, **a list of 10 float values should be provided**. **Each value corresponds to each robot’s left or right wheel’s velocity in m/s.**
 
 <table>
   <tr>
@@ -74,11 +74,11 @@ Once the wheel velocities are requested, the simulator program keeps the same wh
 
 ① The player program sends a new set of wheel velocities. In this case, the wheel velocities are updated accordingly.
 
-② The game enters in special states such as [kick-off](AI-Soccer-Rules-P5#7-kick-off), [corner kick](AI-Soccer-Rules-P6#8-corner-kick), [penalty kick](AI-Soccer-Rules-P7#9-penalty-kick) and [goal kick](AI-Soccer-Rules-P8#10-goal-kick). In this case, the wheel velocities of all robots are set to zero. Then, the wheel velocities of the robot that is allowed to move in the state can be updated again when the special state begins. The wheel velocities of remaining robots can be updated again when the special state ends.
+② The game enters in special states such as [kick-off](WCG-AI-Masters-Rules-P5#7-kick-off), [corner kick](WCG-AI-Masters-Rules-P6#8-corner-kick), [penalty kick](WCG-AI-Masters-Rules-P7#9-penalty-kick) and [goal kick](WCG-AI-Masters-Rules-P8#10-goal-kick). In this case, the wheel velocities of all robots are set to zero. Then, the wheel velocities of the robot that is allowed to move in the state can be updated again when the special state begins. The wheel velocities of remaining robots can be updated again when the special state ends.
 
-③ The robot is [sent out](AI-Soccer-Rules-P9#12-robot-send-out) from the field. In this case, that robot’s wheel velocities are set to zero. The wheel velocities can be updated again when the robot returns to the field.
+③ The robot is [sent out](WCG-AI-Masters-Rules-P9#12-robot-send-out) from the field. In this case, that robot’s wheel velocities are set to zero. The wheel velocities can be updated again when the robot returns to the field.
 
 ***
 **END OF DOCUMENT**
 
-[Return to AI Soccer - Main Page](AI-Soccer-Main)
+[Return to WCG AI Masters - Main Page](WCG-AI-Masters-Main)
