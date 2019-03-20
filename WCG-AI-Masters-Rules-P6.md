@@ -1,10 +1,10 @@
-[Previous Page - Section 2 - Rules (5/9)](AI-Soccer-Rules-P5)
+[Previous Page - Section 2 - Rules (5/9)](WCG-AI-Masters-Rules-P5)
 ***
 
 ## Section 2 - RULES
 ### 8) Corner Kick
 
-A corner kick can happen after either [a deadlock in corner area](AI-Soccer-Rules-P3#4-deadlock) or [a ball out](AI-Soccer-Rules-P9#12-robot-send-out). In the corner kick, one team gets the ball ownership and initiates the game by the owner team’s F2 robot kicking the ball. Within a corner kick, **no robots except the ball owner team’s F2 robot can move** until one of following happens:
+A corner kick can happen after either [a deadlock in corner area](WCG-AI-Masters-Rules-P3#4-deadlock) or [a ball out](WCG-AI-Masters-Rules-P9#12-robot-send-out). In the corner kick, one team gets the ball ownership and initiates the game by the owner team’s F2 robot kicking the ball. Within a corner kick, **no robots except the ball owner team’s F2 robot can move** until one of following happens:
 
 ① The ball owner team’s F2 robot kicks the ball.
 
@@ -233,4 +233,4 @@ If the corner of interest is located farther from the ball owner team’s goal, 
 **Note that positions of some robots in two offensive corner kick formations are not vertically flipped versions of each other (all defenders and Team A’s forwards positions are switched). In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
 
 ***
-[Next Page - Section 2 - Rules (7/9)](AI-Soccer-Rules-P7)
+[Next Page - Section 2 - Rules (7/9)](WCG-AI-Masters-Rules-P7)
