@@ -1,16 +1,16 @@
-[Previous Page - Section 3 - Development Guide (Python) (1/3)](AI-Soccer-Development-Guide-Python-P1)
+[Previous Page - Section 3 - Development Guide (Python) (1/3)](WCG-AI-Masters-Development-Guide-Python-P1)
 ***
 
 ## Section 3 - Player Program Development Guide (Python)
 
-> **In AI Soccer, the data provided by the simulation program are pre-modified in a way that you do not need to consider whether you are Team A or Team B. All coordinates and images are rotated by π and the robot marker colors are swapped to make your team Red and located on the left side of the field. You can always assume that your team is Red and located on the left side whether you are Team A or Team B, or whether it is first half or second half.**
+> **In WCG AI Masters, the data provided by the simulation program are pre-modified in a way that you do not need to consider whether you are Team A or Team B. All coordinates and images are rotated by π and the robot marker colors are swapped to make your team Red and located on the left side of the field. You can always assume that your team is Red and located on the left side whether you are Team A or Team B, or whether it is first half or second half.**
 
 ### 3) Data Provided by the Simulation Program
-In AI Soccer, two different dictionaries are sent from the simulation program to provide information of the game. The keys are shown in Table 18 Dictionary ‘info’ and Table 19 Dictionary ‘f’. You can check ‘general_check-variables.py’ and ‘general_image-fetch.py’ to see how these data are accessible in the player program. You can check [general_check-variables.py](https://github.com/wcgaimasters/examples/blob/master/general_check-variables_py/general_check-variables.py) and [general_image-fetch.py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) to see how these data are accessible in the player program.
+In WCG AI Masters, two different dictionaries are sent from the simulation program to provide information of the game. The keys are shown in Table 18 Dictionary ‘info’ and Table 19 Dictionary ‘f’. You can check ‘general_check-variables.py’ and ‘general_image-fetch.py’ to see how these data are accessible in the player program. You can check [general_check-variables.py](https://github.com/wcgaimasters/examples/blob/master/general_check-variables_py/general_check-variables.py) and [general_image-fetch.py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) to see how these data are accessible in the player program.
 
 **3-1. Basic Information Dictionary ‘info’**
 
-The first dictionary is ‘info’ dictionary that contains basic information about the game. **The information held in this dictionary are the values that don’t change throughout the game such as field dimensions and robot specifications. This dictionary is accessible through variable ‘info’ by the player program in the method ‘init_variables()’ (i.e. ‘info[‘game_time’]’ contains the game duration). You should save the information you wish to use in the callback method ‘on_event()’ as class variables.** Note that the information contained in this dictionary will be identical to those shown in [Section 1 – SPECIFICATIONS](AI-Soccer-Specifications-P1) in this document.
+The first dictionary is ‘info’ dictionary that contains basic information about the game. **The information held in this dictionary are the values that don’t change throughout the game such as field dimensions and robot specifications. This dictionary is accessible through variable ‘info’ by the player program in the method ‘init_variables()’ (i.e. ‘info[‘game_time’]’ contains the game duration). You should save the information you wish to use in the callback method ‘on_event()’ as class variables.** Note that the information contained in this dictionary will be identical to those shown in [Section 1 – SPECIFICATIONS](WCG-AI-Masters-Specifications-P1) in this document.
 
 <table>
   <tr>
@@ -141,15 +141,15 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
     <td>int (enumeration)</td>
     <td>Reason for the game pause before current frame<br>The value can be one of following enumerations:
 <br>0. NONE – No pause happened.
-<br>1. GAME_START – Game just began and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">a kick-off</a>.
-<br>2. SCORE_MYTEAM – Your team scored and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">a kick-off</a>.
-<br>3. SCORE_OPPONENT – Opponent’s team scored and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">a kick-off</a>.
+<br>1. GAME_START – Game just began and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
+<br>2. SCORE_MYTEAM – Your team scored and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
+<br>3. SCORE_OPPONENT – Opponent’s team scored and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
 <br>4. GAME_END – Game just ended.
-<br>5. DEADLOCK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P9#11-ball-relocation">A ball relocation</a> happened.
-<br>6. GOALKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">a goal kick</a>.
-<br>7. CORNERKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">a corner kick</a>.
-<br>8. PENALTYKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">a penalty kick</a>.
-<br>9. HALFTIME – Second half just began and game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">a kick-off</a>. 
+<br>5. DEADLOCK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P9#11-ball-relocation">A ball relocation</a> happened.
+<br>6. GOALKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">a goal kick</a>.
+<br>7. CORNERKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">a corner kick</a>.
+<br>8. PENALTYKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">a penalty kick</a>.
+<br>9. HALFTIME – Second half just began and game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>. 
 <br>10. EPISODE_END – Game just ended (replaces GAME_END when ‘repeat’ is true).
 <br>※ About ‘repeat’, please refer to the online system documentation.
     </td>
@@ -159,16 +159,16 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
     <td>int (enumeration)</td>
     <td>Current game state<br>The value can be one of following enumerations:
 <br>0. STATE_DEFAULT – Default state
-<br>1. STATE_KICKOFF – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">Kick-off</a> state
-<br>2. STATE_GOALKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">Goal kick</a> state
-<br>3. STATE_CORNERKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">Corner kick</a> state
-<br>4. STATE_PENALTYKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">Penalty kick</a> state
+<br>1. STATE_KICKOFF – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">Kick-off</a> state
+<br>2. STATE_GOALKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">Goal kick</a> state
+<br>3. STATE_CORNERKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">Corner kick</a> state
+<br>4. STATE_PENALTYKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">Penalty kick</a> state
     </td>
   </tr>
   <tr>
     <td align="center"><b>ball_ownership</b></td>
     <td>bool</td>
-    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a><br>※ This value does not mean anything in default state.</td>
+    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">goal kick</a><br>※ This value does not mean anything in default state.</td>
   </tr>
   <tr>
     <td align="center"><b>half_passed</b></td>
@@ -257,7 +257,7 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
   <tr>
     <td align="center"><b>[3]</b></td>
     <td>bool</td>
-    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/AI-Soccer-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
+    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
   </tr>
   <tr>
     <td align="center"><b>[4]</b></td>
@@ -289,9 +289,9 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
 
 **3-3. Image Data**
 
-In AI Soccer, the images sent to the players are not the raw images but a modified image containing same field status. **The image size is 640 x 480.**
+In WCG AI Masters, the images sent to the players are not the raw images but a modified image containing same field status. **The image size is 640 x 480.**
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_view.png" width="800"></img><br><b>AI Soccer with Player Views Shown</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_view.png" width="800"></img><br><b>WCG AI Masters with Player Views Shown</b></p>
 
 In the figure above, the modified images sent to the player programs are shown with a game frame (a full-game sample can be seen [here](https://youtu.be/wYn5Bgq-6go)). **The green field is replaced with a black field, the soccer ball is replaced with an orange ball, and the robot role markers are replaced with special markers.** The image on upper-left corner is sent to Team A and the image on upper-right corner is sent to Team B. Note that Team B’s image is rotated by π and the team colors are swapped.
 
@@ -351,7 +351,7 @@ From the ∏–shaped team marker, you can determine whether the robot is your r
 
 From the green-colored role marker, you can identify which robot it is. 9-bit Hamming code schema was used to generate the five distinguishable patterns. For example, the binary Hamming code for F2 robot is ‘110110101’. The square role marker is sliced into 9 small squares. From the highest bit to the lowest bit, the bits are assigned to the small squares located on upper row’s left to right, middle row’s left to right, and lower row’s left to right. Each small square is colored green if the corresponding bit is 1 and colored black if the corresponding bit is 0.
 
-**In AI Soccer, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch_py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) example to adopt the recombination method.**
+**In WCG AI Masters, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch_py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) example to adopt the recombination method.**
 
 ***
-[Next Page - Section 3 - Development Guide (Python) (3/3)](AI-Soccer-Development-Guide-Python-P3)
+[Next Page - Section 3 - Development Guide (Python) (3/3)](WCG-AI-Masters-Development-Guide-Python-P3)
