@@ -1,10 +1,10 @@
-[Previous Page - Section 2 - Rules (7/9)](AI-Soccer-Rules-P7)
+[Previous Page - Section 2 - Rules (7/9)](WCG-AI-Masters-Rules-P7)
 ***
 
 ## Section 2 - RULES
 ### 10) Goal Kick
 
-A penalty kick can happen after either [a deadlock in penalty area](AI-Soccer-Rules-P3#4-deadlock), [penalty area fouls](AI-Soccer-Rules-P4#5-penalty-area-fouls), or [a ball out](AI-Soccer-Rules-P4#6-ball-out). In the goal kick, one team gets the ball ownership and initiates the game by the owner team’s GK robot kicking the ball. Within a penalty kick, **no robots except the ball owner team’s GK robot can move** until one of following happens:
+A penalty kick can happen after either [a deadlock in penalty area](WCG-AI-Masters-Rules-P3#4-deadlock), [penalty area fouls](WCG-AI-Masters-Rules-P4#5-penalty-area-fouls), or [a ball out](WCG-AI-Masters-Rules-P4#6-ball-out). In the goal kick, one team gets the ball ownership and initiates the game by the owner team’s GK robot kicking the ball. Within a penalty kick, **no robots except the ball owner team’s GK robot can move** until one of following happens:
 
 ① The ball owner team’s GK robot kicks the ball.
 
@@ -65,4 +65,4 @@ A penalty kick can happen after either [a deadlock in penalty area](AI-Soccer-Ru
 **In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
 
 ***
-[Next Page - Section 2 - Rules (9/9)](AI-Soccer-Rules-P9)
+[Next Page - Section 2 - Rules (9/9)](WCG-AI-Masters-Rules-P9)
