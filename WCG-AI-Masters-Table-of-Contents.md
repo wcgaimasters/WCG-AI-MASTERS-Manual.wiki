@@ -4,6 +4,7 @@
 - [Soccer Field](WCG-AI-Masters-Specifications-P1#1-soccer-field)
 - [Soccer Robot](WCG-AI-Masters-Specifications-P2#2-soccer-robot)
 - [Soccer Ball](WCG-AI-Masters-Specifications-P3#3-soccer-ball)
+- [Contact Properties](WCG-AI-Masters-Specifications-P3#4-contact-properties)
 ### [Section 2 - RULES](WCG-AI-Masters-Rules-P1)
 - [5:5 Robot Soccer](WCG-AI-Masters-Rules-P2#1-55-robot-soccer)
 - [Game Duration](WCG-AI-Masters-Rules-P2#2-game-duration)
