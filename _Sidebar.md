@@ -1,3 +1,5 @@
+[WCG AI Masters - Local PC Simulation](How-to-use-local-PC-version-WCG-AI-Masters-simulation-program)
+
 [WCG AI Masters - Main Page](WCG-AI-Masters-Main)
 
 [WCG AI Masters - Table of Contents](WCG-AI-Masters-Table-of-Contents)
