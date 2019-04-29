@@ -1,4 +1,4 @@
-WCG AI Masters simulation runs on Webots Robot Simulator in Linux operating system (tested with Ubuntu 16.04). Below explains how to use WCG AI Masters simulation world for AI development.
+WCG AI Masters simulation runs on [Webots Robot Simulator](https://cyberbotics.com/) in Linux operating system (tested with Ubuntu 16.04). Below explains how to use WCG AI Masters simulation world for AI development.
 
 ### **0. (Python users only) Install required packages**
 
