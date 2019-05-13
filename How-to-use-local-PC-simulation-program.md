@@ -41,3 +41,21 @@ Fields in "tool" specify the extra settings:
 1. "repeat": if set to true, the same game with same opponent is repeated after a game ends. **When set to true, 'EPISODE_END' is sent instead of 'GAME_END' as the 'reset_reason'** (default: false).
 2. "record": if set to true, the game is recorded and saved at "record_path" when the game ends. This setting cannot be used with "repeat" option. **If "repeat" is set to true, "record" will internally be forced to be false** (default: false). **After the game is finished, recording takes several minutes to save the video. You need to wait until 'INFO: Video creation finished.' is shown in the Webots Console (Ctrl + L).**
 3. "record_path": the path in the PC where the recorded video will be stored (default: ""). **This is the path where the video is to be saved and not the filename of the video.** The filename of the video is automatically set as '[{timestamp}]{team_a_name}_{team_b_name}.mp4'.  **With the default empty string, the simulator will attempt to save the video in the root directory '/'. You must specify an adequate path for the video to be stored.**
+
+### **4. (Optional) Setting the simulation system and the learning system separately in two computers**
+
+If you wish to run the WCG AI Masters simulation in one computer and the player program in another computer, you can download [the relay scripts](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/tree/master/scripts) and follow the steps below.
+
+0. Install [Python required packages](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/How-to-use-local-PC-simulation-program/#0-python-users-only-install-required-packages)
+
+1. Download [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/simulator_relay.py) to a computer where the Webots simulator will run and [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/player_relay.py) to another computer where the player program will run.
+
+2. In [config.json](https://github.com/wcgaimasters/wcg_ai_soccer/blob/master/config.json), change the path of one team's executable to [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/simulator_relay.py).
+
+3. In [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/simulator_relay.py), modify 'simulator_ip' to the IP of the computer where Webots will run and 'player_ip' to the IP of the computer where the player program will run.
+
+4. In [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/player_relay.py), modify the 'executable' path to the player program and the 'datapath' to where your custom data written to 'datapath' in the player program will be saved.
+
+5. Execute [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/player_relay.py)
+
+6. Launch Webots and run the simulation.
