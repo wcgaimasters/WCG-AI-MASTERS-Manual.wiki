@@ -14,4 +14,4 @@
 
 [WCG AI Masters - Player Program Development Guide for Python](WCG-AI-Masters-Development-Guide-Python-P1)
 
-[WCG AI MAsters - FAQs](WCG-AI-Masters-FAQS)
+[WCG AI Masters - FAQs](WCG-AI-Masters-FAQS)
