@@ -1,0 +1,5 @@
+### **Which Operating System is Supported for WCG AI Masters simulations?**
+
+We recommend to use Ubuntu 16.04 distribution for WCG AI Masters simulations.
+
+Although Webots simulator supports Windows, Linux, and Mac, [our simulation system](https://github.com/wcgaimasters/wcg_ai_soccer) is currently only bundled with Linux libraries ([Boost](https://www.boost.org/) and [Bonefish](https://github.com/tplgy/bonefish) are two required libraries that need compilation) prebuilt in Ubuntu 16.04. If you wish to run WCG AI Masters simulation system in an OS other than Linux (the pre-compiled libraries may not work on Linux distributions other than Ubuntu 16.04 too), you may download the source libraries of [Boost](https://www.boost.org/) and [Bonefish](https://github.com/tplgy/bonefish) and build them on the OS you wish to use.
