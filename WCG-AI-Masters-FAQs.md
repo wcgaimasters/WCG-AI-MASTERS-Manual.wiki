@@ -1,4 +1,4 @@
-### **Which Operating System is Supported for WCG AI Masters simulations?**
+### **1. Which Operating System is Supported for WCG AI Masters simulations?**
 
 We recommend to use Ubuntu 16.04 distribution for WCG AI Masters simulations.
 
