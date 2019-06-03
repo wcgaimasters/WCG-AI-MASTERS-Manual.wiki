@@ -8,11 +8,11 @@ For simplicity, WCG AI Masters has foul rules only in the penalty area and they 
 
 **5-1. Penalty Area Foul by Defense**
 
-**The team defending the goal near the penalty area (i.e. team on left in left penalty area) can only have three robots inside that penalty area at the same time.** If four or more robots are in that penalty area, the game will proceed to [a penalty kick](WCG-AI-Masters-Rules-P7#9-penalty-kick). The offense team will get the ball ownership.
+**The team defending the goal near the penalty area (i.e. team on left in left penalty area) can only have three robots inside that penalty area at the same time when the ball is located inside that penalty area.** If four or more robots are in that penalty area, the game will proceed to [a penalty kick](WCG-AI-Masters-Rules-P7#9-penalty-kick). The offense team will get the ball ownership.
 
 **5-2. Penalty Area Foul by Offense**
 
-**The team attacking the goal near the penalty area (i.e. team on right in left penalty area) can only have two robots inside that penalty area at the same time.** If three or more robots are in that penalty area, the game will proceed to [a goal kick](WCG-AI-Masters-Rules-P8#10-goal-kick). The defense team will get the ball ownership.
+**The team attacking the goal near the penalty area (i.e. team on right in left penalty area) can only have two robots inside that penalty area at the same time when the ball is located inside that penalty area.** If three or more robots are in that penalty area, the game will proceed to [a goal kick](WCG-AI-Masters-Rules-P8#10-goal-kick). The defense team will get the ball ownership.
 
 ### 6) Ball Out
 
