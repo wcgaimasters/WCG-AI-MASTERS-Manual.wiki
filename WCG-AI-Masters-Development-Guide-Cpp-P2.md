@@ -183,7 +183,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
   <tr>
     <td align="center"><b>opt-coordinates</b></td>
-    <td>boost::optional&lt;coordinates&gt;<br>※**coordinates** is a nested structure</td>
+    <td>boost::optional&lt;coordinates&gt;<br>※<b>coordinates</b> is a nested structure</td>
     <td>Current robots and ball states<br>※ Although it says optional, coordinates will always be provided in this competition.<br>※ Details are explained in Table <b>Information Stored in Data Structure ‘coordinates’</b>
     </td>
   </tr>
