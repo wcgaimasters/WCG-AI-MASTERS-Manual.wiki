@@ -332,7 +332,7 @@ From the ∏–shaped team marker, you can determine whether the robot is your r
 
 From the green-colored role marker, you can identify which robot it is. 9-bit Hamming code schema was used to generate the five distinguishable patterns. For example, the binary Hamming code for F2 robot is ‘110110101’. The square role marker is sliced into 9 small squares. From the highest bit to the lowest bit, the bits are assigned to the small squares located on upper row’s left to right, middle row’s left to right, and lower row’s left to right. Each small square is colored green if the corresponding bit is 1 and colored black if the corresponding bit is 0.
 
-**In WCG AI Masters, image frames are sent in fragments in order to save the communication bandwith. To use images, please check ‘update()’ implementation in [general_image-fetch_cpp](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_cpp/general_image-fetch.cpp) example to adopt the recombination method.**
+**In WCG AI Masters, image frames are sent in fragments in order to save the communication bandwith. To use images, please check ‘update()’ implementation in [general_image-fetch.cpp](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_cpp/general_image-fetch.cpp) example to adopt the recombination method.**
 
 ***
 [Next Page - Section 3 - Development Guide (C++) (3/3)](WCG-AI-Masters-Development-Guide-Cpp-P3)
